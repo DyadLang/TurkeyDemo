@@ -9,6 +9,16 @@ Heat enters at the skin and takes hours to reach the center, so the two ends of
 the bird are never at the same temperature. This demo simulates that journey,
 using [Dyad](https://help.juliahub.com/dyad/dev/).
 
+## Get this demo
+
+This demo is part of the [DyadDemos](https://github.com/DyadLang/DyadDemos) collection.
+Get it on its own with:
+
+```sh
+git clone https://github.com/DyadLang/TurkeyDemo.git
+cd TurkeyDemo
+```
+
 ## The approach
 
 The turkey is treated as a sphere sliced into concentric shells, like the layers
